@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Email Writer & Tone Changer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>AI Email <span class="gradient-text">Writer</span></h1>
+            <p>Elevate your communication with expert tone adjustment.</p>
+        </header>
+
+        <section class="editor-grid">
+            <div class="input-card card">
+                <div class="card-header">
+                    <h2>Original Email</h2>
+                    <button id="clear-btn" class="text-btn">Clear</button>
+                </div>
+                <textarea id="email-input" placeholder="Paste your email here..."></textarea>
+
+                <div class="controls">
+                    <div class="control-group">
+                        <label for="tone-select">Choose Tone</label>
+                        <select id="tone-select">
+                            <option value="Professional">Professional</option>
+                            <option value="Friendly">Friendly</option>
+                            <option value="Confident">Confident</option>
+                            <option value="Persuasive">Persuasive</option>
+                            <option value="Polite">Polite</option>
+                            <option value="Urgent">Urgent</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="action-grid">
+                    <button class="action-btn primary" data-action="rewrite">Rewrite</button>
+                    <button class="action-btn" data-action="shorten">Shorten</button>
+                    <button class="action-btn" data-action="expand">Expand</button>
+                    <button class="action-btn" data-action="summarize">Summarize</button>
+                </div>
+            </div>
+
+            <div class="output-card card">
+                <div class="card-header">
+                    <h2>AI Improved</h2>
+                    <button id="copy-btn" class="text-btn">Copy</button>
+                </div>
+                <div id="result-container">
+                    <div id="placeholder-text">Your improved email will appear here...</div>
+                    <div id="loader" class="hidden">
+                        <div class="spinner"></div>
+                        <p>AI is thinking...</p>
+                    </div>
+                    <div id="rewritten-result" class="hidden"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
